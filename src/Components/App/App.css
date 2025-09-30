@@ -1,0 +1,36 @@
+.App {
+    height: 550px;
+    box-sizing: border-box;
+    /* width & height stretch to end of border */
+    display: grid;
+    grid-template-rows: 10% 85% 5%;
+    color: rgb(218, 92, 46);;
+    font-family: 'MyCustomFont', sans-serif;
+    grid-template-columns: 1fr;
+    
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('/src/assets/images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Keeps background fixed while scrolling */
+}
+
+header,
+footer {
+    grid-column: 1;
+    
+}
+
+
+
+main {
+    overflow: auto;
+    color: rgb(218, 92, 46);;
+    grid-column: 1;
+    grid-row: 2;
+
+}

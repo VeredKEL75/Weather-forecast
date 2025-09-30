@@ -1,0 +1,73 @@
+.Main {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 10px;
+    gap: 30px;
+    height: 80%;
+    box-sizing: border-box;
+    margin-left: 100px;
+    
+}
+
+.searchBar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.CityInfo {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.forecastSection {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+
+.forecastStyle {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    overflow-y: auto;
+    max-height: 500px; 
+}
+
+
+.searchBar>label {
+    font-size: 15px;
+    color: rgb(239, 218, 214);
+}
+
+.searchBar>select {
+    font-size: 15px;
+    width: 200px;
+    height: 30px;
+    margin-left: 1px;
+    border-radius: 8px;
+}
+
+.searchBar>button {
+    width: 100px;
+    height: 30px;
+    color: rgb(239, 218, 214);
+    margin-left: 10px;
+    background-color: rgb(218, 92, 46);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.searchBar>button:hover {
+    background-color: rgb(80, 156, 155);
+    color: white;
+    transform: scale(1.05);
+
+}
